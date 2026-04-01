@@ -1,0 +1,50 @@
+
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+  <title>Questa Coverage Report</title>
+  <link rel="StyleSheet" media="screen" href="../css/hdl2html.css"/>
+</head>
+<body id="hdl2html">
+  <tt>
+<pre>
+<a name="1"><q-n>     1  </q-n></a><q-w>class</q-w> mem_bfm;
+<a name="2"><q-n>     2  </q-n></a>	mem_tx tx;
+<a name="3"><q-n>     3  </q-n></a> <q-w>virtual</q-w> mem_intr vif;
+<a name="4"><q-n>     4  </q-n></a>	<q-w>task</q-w> run();
+<a name="5"><q-n>     5  </q-n></a>	vif=tb.pif;
+<a name="6"><q-n>     6  </q-n></a>		<q-w>forever</q-w> <q-w>begin</q-w>
+<a name="7"><q-n>     7  </q-n></a>		tx=<q-w>new</q-w>();
+<a name="8"><q-n>     8  </q-n></a>			mem_common::gen2bfm.get(tx);
+<a name="9"><q-n>     9  </q-n></a>			driver_tx(tx);
+<a name="10"><q-n>     10  </q-n></a>			tx.print(<q-l>"mem_bfm"</q-l>);
+<a name="11"><q-n>     11  </q-n></a>		<q-w>end</q-w>
+<a name="12"><q-n>     12  </q-n></a>	<q-w>endtask</q-w>
+<a name="13"><q-n>     13  </q-n></a>	 <q-w>task</q-w> driver_tx(mem_tx tx);
+<a name="14"><q-n>     14  </q-n></a>	 	@( vif.bfm_cb);
+<a name="15"><q-n>     15  </q-n></a>			vif.bfm_cb.wr_rd&lt;=tx.wr_rd;
+<a name="16"><q-n>     16  </q-n></a>			vif.bfm_cb.addr&lt;=tx.addr;
+<a name="17"><q-n>     17  </q-n></a>			<q-w>if</q-w>(tx.wr_rd==1)
+<a name="18"><q-n>     18  </q-n></a>			vif.bfm_cb.wdata&lt;=tx.wdata;
+<a name="19"><q-n>     19  </q-n></a>			<q-w>else</q-w> vif.bfm_cb.wdata&lt;=0; 
+<a name="20"><q-n>     20  </q-n></a>			vif.bfm_cb.valid&lt;=1;
+<a name="21"><q-n>     21  </q-n></a>			<q-w>wait</q-w>(vif.bfm_cb.ready==1);
+<a name="22"><q-n>     22  </q-n></a>				<q-w>if</q-w>(tx.wr_rd==0)<q-w>begin</q-w>
+<a name="23"><q-n>     23  </q-n></a>				@(vif.bfm_cb);
+<a name="24"><q-n>     24  </q-n></a>		    	tx.rdata=vif.bfm_cb.rdata;
+<a name="25"><q-n>     25  </q-n></a>			<q-w>end</q-w>
+<a name="26"><q-n>     26  </q-n></a>			<q-w>else</q-w>
+<a name="27"><q-n>     27  </q-n></a>			tx.rdata=0;
+<a name="28"><q-n>     28  </q-n></a>			@( vif.bfm_cb);
+<a name="29"><q-n>     29  </q-n></a>			vif.bfm_cb.wr_rd&lt;=0;
+<a name="30"><q-n>     30  </q-n></a>			vif.bfm_cb.addr&lt;=0;
+<a name="31"><q-n>     31  </q-n></a>			vif.bfm_cb.wdata&lt;=0;
+<a name="32"><q-n>     32  </q-n></a>			vif.bfm_cb.valid&lt;=0;
+<a name="33"><q-n>     33  </q-n></a>		<q-w>endtask</q-w>
+<a name="34"><q-n>     34  </q-n></a><q-w>endclass</q-w>
+</pre>
+</tt>
+
+  
+</body>
+</html>

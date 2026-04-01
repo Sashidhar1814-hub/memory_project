@@ -1,0 +1,137 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/sashi/OneDrive/Desktop/projects/mem_project
+T5wr_5rd
+!s110 1775028652
+V6LoZbg_CCcW=HOR[[dmj;0
+Z1 04 2 4 work tb fast 0
+!s102 +cover=fcbest
+o+cover=fcbest
+Z2 tCvgOpt 0
+n5wr_5rd
+Z3 OL;O;10.7c;67
+T_opt
+!s110 1770275742
+VZ<o;@dBl8P;C43^M4aV>f0
+R1
+=1-2c98118eeaa7-6984439e-2a5-2e1c
+o-quiet -auto_acc_if_foreign -work work
+R2
+n@_opt
+R3
+R0
+Xlist_svh_unit
+!s115 mem_intr
+Z4 DXx6 sv_std 3 std 0 22 d=_JfHTnXCN[H5FjiaJJc0
+Vh0^Y6:I<`aDh`5lF169ah3
+r1
+!s85 0
+!i10b 1
+!s100 lLeCTN0CaZ;:7`]ZN6^BW3
+Ih0^Y6:I<`aDh`5lF169ah3
+!i103 1
+S1
+R0
+w1770275710
+8list.svh
+Flist.svh
+Fmem_common.sv
+Z5 Fmem.sv
+Fmem_tx.sv
+Z6 Fmem_intr.sv
+Fmem_gen.sv
+Fmem_bfm.sv
+Fmem_mon.sv
+Fmem_cov.sv
+Fmem_agt.sv
+Fmem_sbd.sv
+Fmem_env.sv
+Z7 Fmem_tb.sv
+L0 1
+Z8 OL;L;10.7c;67
+31
+Z9 !s108 1775028559.000000
+Z10 !s107 mem_tb.sv|mem_env.sv|mem_sbd.sv|mem_agt.sv|mem_cov.sv|mem_mon.sv|mem_bfm.sv|mem_gen.sv|mem_intr.sv|mem_tx.sv|mem.sv|mem_common.sv|list.svh|
+Z11 !s90 -reportprogress|300|list.svh|
+!i113 0
+Z12 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vmem
+R4
+Z13 DXx4 work 13 list_svh_unit 0 22 h0^Y6:I<`aDh`5lF169ah3
+Z14 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+!i10b 1
+!s100 jGVj@>G8oF4<RHbEiOUNj0
+IDeG]b`G6gV@5]5W:zdDl:1
+Z15 !s105 list_svh_unit
+S1
+R0
+w1763598208
+8mem.sv
+R5
+L0 1
+R8
+31
+R9
+R10
+R11
+!i113 0
+R12
+R2
+Ymem_intr
+R4
+R13
+R14
+r1
+!s85 0
+!i10b 1
+!s100 jP8ko^3UT0D]EV;lcO]o02
+Ik43^Mi5Xmg1<XPNK<_RkM0
+R15
+S1
+R0
+w1763615099
+8mem_intr.sv
+R6
+L0 1
+R8
+31
+R9
+R10
+R11
+!i113 0
+R12
+R2
+vtb
+R4
+R13
+R14
+r1
+!s85 0
+!i10b 1
+!s100 zgKX1G:kaG=R3C[eAbjb^3
+IIL4iPHfb?QEH9lY=SzJiG0
+R15
+S1
+R0
+w1764401596
+8mem_tb.sv
+R7
+L0 1
+R8
+31
+R9
+R10
+R11
+!i113 0
+R12
+R2

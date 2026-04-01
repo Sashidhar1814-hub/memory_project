@@ -1,0 +1,116 @@
+var g_data = {
+b5:[{dummy:0},
+{anchor:'cvg33',items:[{z:'		if(res==1)begin',hf:'__HDL_srcfile_3.htm',f:'mem.sv',l:'10',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'		if(res==1)begin',hf:'__HDL_srcfile_3.htm',f:'mem.sv',l:'10',h:'2',c:'g'}
+,{cr:'c',t:'E',z:'		else begin',hf:'__HDL_srcfile_3.htm',f:'mem.sv',l:'15',h:'25',c:'g'}
+]},
+{anchor:'cvg34',items:[{z:'			if(valid==1)begin',hf:'__HDL_srcfile_3.htm',f:'mem.sv',l:'16',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'			if(valid==1)begin',hf:'__HDL_srcfile_3.htm',f:'mem.sv',l:'16',h:'15',c:'g'}
+,{cr:'c',t:'E',z:'			else',hf:'__HDL_srcfile_3.htm',f:'mem.sv',l:'22',h:'10',c:'g'}
+]},
+{anchor:'cvg35',items:[{z:'				if(wr_rd==1)mem[addr]=wdata;',hf:'__HDL_srcfile_3.htm',f:'mem.sv',l:'18',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'				if(wr_rd==1)mem[addr]=wdata;',hf:'__HDL_srcfile_3.htm',f:'mem.sv',l:'18',h:'10',c:'g'}
+,{cr:'c',t:'E',z:'				else',hf:'__HDL_srcfile_3.htm',f:'mem.sv',l:'19',h:'5',c:'g'}
+]}],
+b32:[{dummy:0},
+{anchor:'cvg33',items:[{z:'		if(res==1)begin',hf:'__HDL_srcfile_3.htm',f:'mem.sv',l:'10',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'		if(res==1)begin',hf:'__HDL_srcfile_3.htm',f:'mem.sv',l:'10',h:'2',c:'g'}
+,{cr:'c',t:'E',z:'		else begin',hf:'__HDL_srcfile_3.htm',f:'mem.sv',l:'15',h:'25',c:'g'}
+]},
+{anchor:'cvg34',items:[{z:'			if(valid==1)begin',hf:'__HDL_srcfile_3.htm',f:'mem.sv',l:'16',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'			if(valid==1)begin',hf:'__HDL_srcfile_3.htm',f:'mem.sv',l:'16',h:'15',c:'g'}
+,{cr:'c',t:'E',z:'			else',hf:'__HDL_srcfile_3.htm',f:'mem.sv',l:'22',h:'10',c:'g'}
+]},
+{anchor:'cvg35',items:[{z:'				if(wr_rd==1)mem[addr]=wdata;',hf:'__HDL_srcfile_3.htm',f:'mem.sv',l:'18',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'				if(wr_rd==1)mem[addr]=wdata;',hf:'__HDL_srcfile_3.htm',f:'mem.sv',l:'18',h:'10',c:'g'}
+,{cr:'c',t:'E',z:'				else',hf:'__HDL_srcfile_3.htm',f:'mem.sv',l:'19',h:'5',c:'g'}
+]}],
+b3:[{dummy:0},
+{anchor:'cvg7',items:[{z:'	if(mem_common::matching!=0&&mem_common::mismatching==0)begin',hf:'__HDL_srcfile_2.htm',f:'mem_tb.sv',l:'23',c:'Y',p:'50.00'}
+,{cr:'c',t:'I',z:'	if(mem_common::matching!=0&&mem_common::mismatching==0)begin',hf:'__HDL_srcfile_2.htm',f:'mem_tb.sv',l:'23',h:'1',c:'g'}
+,{cr:'m',t:'E',z:'	else begin',hf:'__HDL_srcfile_2.htm',f:'mem_tb.sv',l:'27',h:'0',c:'r'}
+]}],
+b6:[{dummy:0},
+{anchor:'cvg7',items:[{z:'	if(mem_common::matching!=0&&mem_common::mismatching==0)begin',hf:'__HDL_srcfile_2.htm',f:'mem_tb.sv',l:'23',c:'Y',p:'50.00'}
+,{cr:'c',t:'I',z:'	if(mem_common::matching!=0&&mem_common::mismatching==0)begin',hf:'__HDL_srcfile_2.htm',f:'mem_tb.sv',l:'23',h:'1',c:'g'}
+,{cr:'m',t:'E',z:'	else begin',hf:'__HDL_srcfile_2.htm',f:'mem_tb.sv',l:'27',h:'0',c:'r'}
+]}],
+b74:[{dummy:0},
+{anchor:'cvg75',items:[{z:'	case(mem_common::test_name)',hf:'__HDL_srcfile_5.htm',f:'mem_gen.sv',l:'4',c:'R',p:'16.66'}
+,{cr:'m',t:'T',f:'list.svh',l:'13',h:'0',c:'r'}
+,{cr:'m',t:'T',z:'	case(mem_common::test_name)',hf:'__HDL_srcfile_6.htm',f:'list.svh',l:'13',h:'0',c:'r'}
+,{cr:'m',t:'T',z:'	case(mem_common::test_name)',hf:'__HDL_srcfile_6.htm',f:'list.svh',l:'13',h:'0',c:'r'}
+,{cr:'c',t:'T',z:'	case(mem_common::test_name)',hf:'__HDL_srcfile_6.htm',f:'list.svh',l:'13',h:'1',c:'g'}
+,{cr:'m',t:'T',z:'	case(mem_common::test_name)',hf:'__HDL_srcfile_6.htm',f:'list.svh',l:'13',h:'0',c:'r'}
+,{cr:'m',t:'A',z:'	case(mem_common::test_name)',hf:'__HDL_srcfile_5.htm',f:'mem_gen.sv',l:'4',h:'0',c:'r'}
+]}],
+b78:[{dummy:0},
+{anchor:'cvg79',items:[{z:'			if(tx.wr_rd==1)',hf:'__HDL_srcfile_7.htm',f:'mem_bfm.sv',l:'17',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'			if(tx.wr_rd==1)',hf:'__HDL_srcfile_7.htm',f:'mem_bfm.sv',l:'17',h:'5',c:'g'}
+,{cr:'c',t:'E',z:'			else vif.bfm_cb.wdata&lt;=0; ',hf:'__HDL_srcfile_7.htm',f:'mem_bfm.sv',l:'19',h:'5',c:'g'}
+]},
+{anchor:'cvg80',items:[{z:'				if(tx.wr_rd==0)begin',hf:'__HDL_srcfile_7.htm',f:'mem_bfm.sv',l:'22',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'				if(tx.wr_rd==0)begin',hf:'__HDL_srcfile_7.htm',f:'mem_bfm.sv',l:'22',h:'5',c:'g'}
+,{cr:'c',t:'E',z:'			else',hf:'__HDL_srcfile_7.htm',f:'mem_bfm.sv',l:'26',h:'5',c:'g'}
+]}],
+b86:[{dummy:0},
+{anchor:'cvg87',items:[{z:'			if(vif.mon_cb.valid&&vif.mon_cb.ready)begin',hf:'__HDL_srcfile_8.htm',f:'mem_mon.sv',l:'9',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'			if(vif.mon_cb.valid&&vif.mon_cb.ready)begin',hf:'__HDL_srcfile_8.htm',f:'mem_mon.sv',l:'9',h:'10',c:'g'}
+,{cr:'c',t:'A',z:'			if(vif.mon_cb.valid&&vif.mon_cb.ready)begin',hf:'__HDL_srcfile_8.htm',f:'mem_mon.sv',l:'9',h:'64',c:'g'}
+]},
+{anchor:'cvg88',items:[{z:'			if(tx.wr_rd==1)',hf:'__HDL_srcfile_8.htm',f:'mem_mon.sv',l:'12',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'			if(tx.wr_rd==1)',hf:'__HDL_srcfile_8.htm',f:'mem_mon.sv',l:'12',h:'5',c:'g'}
+,{cr:'c',t:'E',z:'			else',hf:'__HDL_srcfile_8.htm',f:'mem_mon.sv',l:'14',h:'5',c:'g'}
+]},
+{anchor:'cvg89',items:[{z:'			if(tx.wr_rd==0)begin',hf:'__HDL_srcfile_8.htm',f:'mem_mon.sv',l:'16',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'			if(tx.wr_rd==0)begin',hf:'__HDL_srcfile_8.htm',f:'mem_mon.sv',l:'16',h:'5',c:'g'}
+,{cr:'c',t:'E',z:'			else',hf:'__HDL_srcfile_8.htm',f:'mem_mon.sv',l:'20',h:'5',c:'g'}
+]}],
+b105:[{dummy:0},
+{anchor:'cvg106',items:[{z:'			if(tx.wr_rd==1) ass[tx.addr]=tx.wdata;',hf:'__HDL_srcfile_11.htm',f:'mem_sbd.sv',l:'8',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'			if(tx.wr_rd==1) ass[tx.addr]=tx.wdata;',hf:'__HDL_srcfile_11.htm',f:'mem_sbd.sv',l:'8',h:'5',c:'g'}
+,{cr:'c',t:'E',z:'			else begin ',hf:'__HDL_srcfile_11.htm',f:'mem_sbd.sv',l:'9',h:'5',c:'g'}
+]},
+{anchor:'cvg107',items:[{z:'			if(ass[tx.addr]==tx.rdata)begin',hf:'__HDL_srcfile_11.htm',f:'mem_sbd.sv',l:'10',c:'Y',p:'50.00'}
+,{cr:'c',t:'I',z:'			if(ass[tx.addr]==tx.rdata)begin',hf:'__HDL_srcfile_11.htm',f:'mem_sbd.sv',l:'10',h:'5',c:'g'}
+,{cr:'m',t:'E',z:'			else',hf:'__HDL_srcfile_11.htm',f:'mem_sbd.sv',l:'13',h:'0',c:'r'}
+]}],
+b119:[{dummy:0},
+{anchor:'cvg120',items:[{z:'	case(mem_common::test_name)',hf:'__HDL_srcfile_5.htm',f:'mem_gen.sv',l:'4',c:'Y',p:'50.00'}
+,{cr:'c',t:'T',f:'list.svh',l:'13',h:'1',c:'g'}
+,{cr:'m',t:'A',z:'	case(mem_common::test_name)',hf:'__HDL_srcfile_5.htm',f:'mem_gen.sv',l:'4',h:'0',c:'r'}
+]}],
+b123:[{dummy:0},
+{anchor:'cvg124',items:[{z:'			if(tx.wr_rd==1)',hf:'__HDL_srcfile_7.htm',f:'mem_bfm.sv',l:'17',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'			if(tx.wr_rd==1)',hf:'__HDL_srcfile_7.htm',f:'mem_bfm.sv',l:'17',h:'5',c:'g'}
+,{cr:'c',t:'E',z:'			else vif.bfm_cb.wdata&lt;=0; ',hf:'__HDL_srcfile_7.htm',f:'mem_bfm.sv',l:'19',h:'5',c:'g'}
+]},
+{anchor:'cvg125',items:[{z:'				if(tx.wr_rd==0)begin',hf:'__HDL_srcfile_7.htm',f:'mem_bfm.sv',l:'22',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'				if(tx.wr_rd==0)begin',hf:'__HDL_srcfile_7.htm',f:'mem_bfm.sv',l:'22',h:'5',c:'g'}
+,{cr:'c',t:'E',z:'			else',hf:'__HDL_srcfile_7.htm',f:'mem_bfm.sv',l:'26',h:'5',c:'g'}
+]}],
+b131:[{dummy:0},
+{anchor:'cvg132',items:[{z:'			if(vif.mon_cb.valid&&vif.mon_cb.ready)begin',hf:'__HDL_srcfile_8.htm',f:'mem_mon.sv',l:'9',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'			if(vif.mon_cb.valid&&vif.mon_cb.ready)begin',hf:'__HDL_srcfile_8.htm',f:'mem_mon.sv',l:'9',h:'10',c:'g'}
+,{cr:'c',t:'A',z:'			if(vif.mon_cb.valid&&vif.mon_cb.ready)begin',hf:'__HDL_srcfile_8.htm',f:'mem_mon.sv',l:'9',h:'64',c:'g'}
+]},
+{anchor:'cvg133',items:[{z:'			if(tx.wr_rd==1)',hf:'__HDL_srcfile_8.htm',f:'mem_mon.sv',l:'12',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'			if(tx.wr_rd==1)',hf:'__HDL_srcfile_8.htm',f:'mem_mon.sv',l:'12',h:'5',c:'g'}
+,{cr:'c',t:'E',z:'			else',hf:'__HDL_srcfile_8.htm',f:'mem_mon.sv',l:'14',h:'5',c:'g'}
+]},
+{anchor:'cvg134',items:[{z:'			if(tx.wr_rd==0)begin',hf:'__HDL_srcfile_8.htm',f:'mem_mon.sv',l:'16',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'			if(tx.wr_rd==0)begin',hf:'__HDL_srcfile_8.htm',f:'mem_mon.sv',l:'16',h:'5',c:'g'}
+,{cr:'c',t:'E',z:'			else',hf:'__HDL_srcfile_8.htm',f:'mem_mon.sv',l:'20',h:'5',c:'g'}
+]}],
+b150:[{dummy:0},
+{anchor:'cvg151',items:[{z:'			if(tx.wr_rd==1) ass[tx.addr]=tx.wdata;',hf:'__HDL_srcfile_11.htm',f:'mem_sbd.sv',l:'8',c:'G',p:'100.00'}
+,{cr:'c',t:'I',z:'			if(tx.wr_rd==1) ass[tx.addr]=tx.wdata;',hf:'__HDL_srcfile_11.htm',f:'mem_sbd.sv',l:'8',h:'5',c:'g'}
+,{cr:'c',t:'E',z:'			else begin ',hf:'__HDL_srcfile_11.htm',f:'mem_sbd.sv',l:'9',h:'5',c:'g'}
+]},
+{anchor:'cvg152',items:[{z:'			if(ass[tx.addr]==tx.rdata)begin',hf:'__HDL_srcfile_11.htm',f:'mem_sbd.sv',l:'10',c:'Y',p:'50.00'}
+,{cr:'c',t:'I',z:'			if(ass[tx.addr]==tx.rdata)begin',hf:'__HDL_srcfile_11.htm',f:'mem_sbd.sv',l:'10',h:'5',c:'g'}
+,{cr:'m',t:'E',z:'			else',hf:'__HDL_srcfile_11.htm',f:'mem_sbd.sv',l:'13',h:'0',c:'r'}
+]}],
+dummyEnd:0
+};
+processBranchesData(g_data);

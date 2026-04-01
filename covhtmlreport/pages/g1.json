@@ -1,0 +1,14 @@
+var g_data = {
+g96:[{dummy:0},
+{name:'CG',f:1,type:1,id:98,tb:'18',h:'7',m:'11',hp:'38.88%',cov:['65.62%','Y'],g:'100.00%',gp:['65.62%','Y'],opts:[[],['merge_instance','auto(true)']],lnk:'__HDL_srcfile_9.htm#3',parent:'96'}],
+c98:{name:'CG',type:1,pHash:'96',pPath:'/list_svh_unit/mem_cov',totals:[18,7,'38.88%','R',0,0,'0.00%','R'],cvp:[{dummy:0},
+{name:'WR_RD',f:1,type:4,id:99,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_9.htm#4',parent:'98'},
+{name:'ADDR',f:1,type:4,id:100,tb:'16',h:'5',m:'11',hp:'31.25%',cov:['31.25%','R'],g:'100.00%',gp:['31.25%','R'],hasb:1,lnk:'__HDL_srcfile_9.htm#8',parent:'98'}],crx:[{dummy:0}]},
+g141:[{dummy:0},
+{name:'CG',f:1,type:1,id:143,tb:'18',h:'7',m:'11',hp:'38.88%',cov:['65.62%','Y'],g:'100.00%',gp:['65.62%','Y'],opts:[[],['merge_instance','true']],lnk:'__HDL_srcfile_9.htm#3',parent:'141'}],
+c143:{name:'CG',type:1,pHash:'141',pPath:'work.list_svh_unit::mem_cov',totals:[18,7,'38.88%','R',0,0,'0.00%','R'],cvp:[{dummy:0},
+{name:'WR_RD',f:1,type:4,id:144,tb:'2',h:'2',m:'0',hp:'100.00%',cov:['100.00%','G'],g:'100.00%',gp:['100.00%','G'],hasb:1,lnk:'__HDL_srcfile_9.htm#4',parent:'143'},
+{name:'ADDR',f:1,type:4,id:145,tb:'16',h:'5',m:'11',hp:'31.25%',cov:['31.25%','R'],g:'100.00%',gp:['31.25%','R'],hasb:1,lnk:'__HDL_srcfile_9.htm#8',parent:'143'}],crx:[{dummy:0}]},
+dummyEnd:0
+};
+processCovergroupsData(g_data);
